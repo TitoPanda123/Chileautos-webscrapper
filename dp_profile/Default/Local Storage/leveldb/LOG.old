@@ -1,0 +1,8 @@
+2026/03/09-15:55:10.170 6148 Reusing MANIFEST C:\Users\kolas\OneDrive\Escritorio\proyectos\Chileautos\dp_profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/03/09-15:55:10.176 6148 Recovering log #4
+2026/03/09-15:55:10.177 6148 Level-0 table #6: started
+2026/03/09-15:55:10.191 6148 Level-0 table #6: 39388 bytes OK
+2026/03/09-15:55:10.192 6148 Recovering log #6
+2026/03/09-15:55:10.194 6148 Reusing old log C:\Users\kolas\OneDrive\Escritorio\proyectos\Chileautos\dp_profile\Default\Local Storage\leveldb/000006.log 
+2026/03/09-15:55:10.196 6148 Delete type=0 #4
+2026/03/09-15:55:10.196 6148 Delete type=2 #7
